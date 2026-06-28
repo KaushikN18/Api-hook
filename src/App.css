@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fc;
+  padding: 40px;
+}
+
+/* Container */
+.table-container {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+  font-size: 36px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Table Header */
+thead {
+  background: #2563eb;
+  color: white;
+}
+
+th {
+  padding: 16px;
+  font-size: 17px;
+  text-align: left;
+  border: 1px solid #d1d5db;
+}
+
+/* Table Data */
+td {
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Alternate Row Color */
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+  background: #dbeafe;
+  transition: 0.3s;
+}
+
+/* Website Link */
+td:last-child {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 850px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
